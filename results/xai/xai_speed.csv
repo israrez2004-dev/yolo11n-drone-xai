@@ -1,0 +1,5 @@
+,median_ms,x_detector,maps_per_second
+detector only,14.8,1.0,67.6
+ODAM,43.6,2.9,22.9
+GradCAM,44.3,3.0,22.6
+DRISE,1833.6,123.9,0.5

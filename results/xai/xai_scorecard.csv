@@ -1,0 +1,4 @@
+method,drop_vs_random,pointing,energy,null_pct,insertion_auc,deletion_auc,stability_rho,median_ms
+DRISE,0.187,0.15,0.028,0.0,0.726,0.001,0.728,1833.6
+GradCAM,0.07,0.367,0.054,0.0,0.032,0.109,0.301,44.3
+ODAM,0.186,0.958,0.648,0.0,0.433,0.002,0.766,43.6

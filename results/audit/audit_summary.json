@@ -1,0 +1,11 @@
+{
+  "ir_pos": 1200,
+  "ir_neg": 180,
+  "rgb_pos": 1200,
+  "rgb_neg": 180,
+  "stems_match": true,
+  "labels_identical": 1200,
+  "train_source": "Patching Drone Detection dataset (Hugging Face)",
+  "train_modality": "RGB",
+  "eval_source": "IEEE DataPort dual-spectrum drone dataset"
+}
