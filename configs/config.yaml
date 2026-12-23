@@ -1,0 +1,11 @@
+model_path: best.pt
+data_root: data
+output_dir: results_V4_FINAL
+imgsz: 640
+conf: 0.25
+iou_match: 0.30
+nms_iou: 0.45
+n_per_case: 30
+drise_masks: 200
+drise_grid: 16
+seed: 0
