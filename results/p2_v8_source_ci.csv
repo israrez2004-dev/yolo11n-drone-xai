@@ -1,0 +1,5 @@
+detector,rule,versus,dF1,F1_lo,F1_hi,dAP,AP_lo,AP_hi
+YOLOv8n (source data),"brightness rule, held-out",IR only,0.0303,-0.019,0.0721,0.0574,0.0097,0.0968
+YOLOv8n (source data),"brightness rule, held-out",RGB only,0.0769,0.0363,0.1233,0.0715,0.0307,0.1222
+YOLOv8n (source data),"brightness rule, held-out",late fusion (max),0.0083,-0.0277,0.0339,-0.019,-0.0476,0.0036
+YOLOv8n (source data),"brightness rule, held-out",late fusion (prob.),0.0018,-0.0329,0.0269,-0.022,-0.0515,0.0008

@@ -1,0 +1,49 @@
+criterion,strategy,n_train,TP,FP,FN,F1
+"original boxes, IoU 0.3",IR only,0,635,149,565,0.64
+"original boxes, IoU 0.3",IR only,50,746,319,454,0.659
+"original boxes, IoU 0.3",IR only,100,745,256,455,0.677
+"original boxes, IoU 0.3",IR only,200,738,194,462,0.692
+"original boxes, IoU 0.3",RGB only,0,633,284,567,0.598
+"original boxes, IoU 0.3",RGB only,50,654,225,546,0.629
+"original boxes, IoU 0.3",RGB only,100,655,247,545,0.623
+"original boxes, IoU 0.3",RGB only,200,610,180,590,0.613
+"original boxes, IoU 0.3",brightness rule,0,732,163,468,0.699
+"original boxes, IoU 0.3",brightness rule,50,792,168,408,0.733
+"original boxes, IoU 0.3",brightness rule,100,809,231,391,0.722
+"original boxes, IoU 0.3",brightness rule,200,775,136,425,0.734
+"original boxes, centre 25 px",IR only,0,690,94,510,0.696
+"original boxes, centre 25 px",IR only,50,765,300,435,0.675
+"original boxes, centre 25 px",IR only,100,755,246,445,0.686
+"original boxes, centre 25 px",IR only,200,742,190,458,0.696
+"original boxes, centre 25 px",RGB only,0,750,167,450,0.709
+"original boxes, centre 25 px",RGB only,50,691,188,509,0.665
+"original boxes, centre 25 px",RGB only,100,680,222,520,0.647
+"original boxes, centre 25 px",RGB only,200,627,163,573,0.63
+"original boxes, centre 25 px",brightness rule,0,823,72,377,0.786
+"original boxes, centre 25 px",brightness rule,50,812,148,388,0.752
+"original boxes, centre 25 px",brightness rule,100,820,220,380,0.732
+"original boxes, centre 25 px",brightness rule,200,783,128,417,0.742
+"shift corrected, IoU 0.3",IR only,0,660,124,540,0.665
+"shift corrected, IoU 0.3",IR only,50,755,310,445,0.667
+"shift corrected, IoU 0.3",IR only,100,753,248,447,0.684
+"shift corrected, IoU 0.3",IR only,200,742,190,458,0.696
+"shift corrected, IoU 0.3",RGB only,0,684,233,516,0.646
+"shift corrected, IoU 0.3",RGB only,50,679,200,521,0.653
+"shift corrected, IoU 0.3",RGB only,100,671,231,529,0.638
+"shift corrected, IoU 0.3",RGB only,200,621,169,579,0.624
+"shift corrected, IoU 0.3",brightness rule,0,751,144,449,0.717
+"shift corrected, IoU 0.3",brightness rule,50,800,160,400,0.741
+"shift corrected, IoU 0.3",brightness rule,100,811,229,389,0.724
+"shift corrected, IoU 0.3",brightness rule,200,777,134,423,0.736
+"shift corrected, centre 12 px",IR only,0,682,102,518,0.688
+"shift corrected, centre 12 px",IR only,50,757,308,443,0.668
+"shift corrected, centre 12 px",IR only,100,750,251,450,0.682
+"shift corrected, centre 12 px",IR only,200,739,193,461,0.693
+"shift corrected, centre 12 px",RGB only,0,744,173,456,0.703
+"shift corrected, centre 12 px",RGB only,50,685,194,515,0.659
+"shift corrected, centre 12 px",RGB only,100,676,226,524,0.643
+"shift corrected, centre 12 px",RGB only,200,622,168,578,0.625
+"shift corrected, centre 12 px",brightness rule,0,819,76,381,0.782
+"shift corrected, centre 12 px",brightness rule,50,807,153,393,0.747
+"shift corrected, centre 12 px",brightness rule,100,817,223,383,0.729
+"shift corrected, centre 12 px",brightness rule,200,779,132,421,0.738

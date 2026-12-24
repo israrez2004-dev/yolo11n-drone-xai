@@ -1,0 +1,15 @@
+run,modality,n,dx,dy
+adverse0,IR,127,-8.9,-0.9
+adverse0,RGB,174,-0.2,-0.9
+adverse1,IR,27,-0.2,-0.7
+adverse1,RGB,37,11.1,0.6
+day0,IR,68,-0.4,-1.2
+day0,RGB,100,13.8,1.7
+day1,IR,34,-6.3,-0.4
+day1,RGB,44,0.1,-0.5
+day2,IR,162,-7.4,-1.0
+day2,RGB,185,0.2,-1.0
+night0,IR,148,-1.0,-1.0
+night0,RGB,148,10.2,0.1
+night1,IR,131,0.5,-0.5
+night1,RGB,68,13.7,-1.2

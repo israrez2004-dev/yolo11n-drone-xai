@@ -1,0 +1,17 @@
+criterion,strategy,versus,dF1,ci_lo,ci_hi
+"original boxes, IoU 0.3",highest confidence,IR only,0.0238,-0.0171,0.0667
+"original boxes, IoU 0.3",highest confidence,RGB only,0.0659,0.022,0.1177
+"original boxes, IoU 0.3",brightness rule (held-out),IR only,0.0623,0.0198,0.1104
+"original boxes, IoU 0.3",brightness rule (held-out),RGB only,0.1044,0.0551,0.1607
+"shift corrected, IoU 0.3",highest confidence,IR only,0.0367,-0.0033,0.0804
+"shift corrected, IoU 0.3",highest confidence,RGB only,0.0558,0.0213,0.0931
+"shift corrected, IoU 0.3",brightness rule (held-out),IR only,0.0515,0.004,0.1033
+"shift corrected, IoU 0.3",brightness rule (held-out),RGB only,0.0706,0.0322,0.1129
+"shift corrected, centre 12 px",highest confidence,IR only,0.0508,0.0047,0.1004
+"shift corrected, centre 12 px",highest confidence,RGB only,0.0354,0.0045,0.0691
+"shift corrected, centre 12 px",brightness rule (held-out),IR only,0.0916,0.0455,0.1416
+"shift corrected, centre 12 px",brightness rule (held-out),RGB only,0.0762,0.0339,0.1229
+"original boxes, centre 25 px",highest confidence,IR only,0.05,0.0034,0.0997
+"original boxes, centre 25 px",highest confidence,RGB only,0.037,0.0072,0.0699
+"original boxes, centre 25 px",brightness rule (held-out),IR only,0.0864,0.0395,0.1366
+"original boxes, centre 25 px",brightness rule (held-out),RGB only,0.0734,0.0315,0.1196

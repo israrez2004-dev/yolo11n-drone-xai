@@ -1,0 +1,4 @@
+strategy,median_ms,p95_ms,fps,device
+one modality,13.74,21.46,72.77,Tesla T4
+brightness rule,14.32,21.69,69.84,Tesla T4
+both modalities,27.22,42.82,36.73,Tesla T4

@@ -1,11 +1,8 @@
-﻿__pycache__/
+/runs/
+/yolov8n.pt
+__pycache__/
 *.pyc
 .ipynb_checkpoints/
-*.pt
-*.pth
-*.jpg
-*.jpeg
-*.bmp
-!results/figures/*.png
-!results/audit/*.png
+.venv/
 .DS_Store
+Thumbs.db

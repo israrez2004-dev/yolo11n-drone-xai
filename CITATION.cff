@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Small-drone detection in infrared and visible images: explanations and modality selection"
+message: "If you use this repository, please cite it, together with the dataset listed in the references."
+type: software
+authors:
+  - {family-names: Rezazgui, given-names: Isra}
+  - {family-names: Ben Ameur, given-names: Amira}
+  - {family-names: Ben Chaabene, given-names: Nour El Houda}
+  - {family-names: Kahloul, given-names: Laid}
+  - {family-names: Youkana, given-names: Imane}
+  - {family-names: Djouani, given-names: Karim}
+repository-code: "https://github.com/israrez2004-dev/yolo11n-drone-xai"
+license: MIT
+references:
+  - type: data
+    title: "Drone datasets"
+    authors:
+      - {family-names: Li, given-names: Jiayue}
+    year: 2025
+    doi: 10.21227/qwct-p555
+    publisher: {name: IEEE DataPort}

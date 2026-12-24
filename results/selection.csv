@@ -1,0 +1,81 @@
+criterion,strategy,scenario,TP,FP,FN,P,R,F1
+"original boxes, IoU 0.3",IR only,all,635,149,565,0.8099,0.5292,0.6401
+"original boxes, IoU 0.3",IR only,day,244,46,156,0.8414,0.61,0.7072
+"original boxes, IoU 0.3",IR only,night,259,26,141,0.9088,0.6475,0.7562
+"original boxes, IoU 0.3",IR only,adverse,132,77,268,0.6316,0.33,0.4335
+"original boxes, IoU 0.3",RGB only,all,633,284,567,0.6903,0.5275,0.598
+"original boxes, IoU 0.3",RGB only,day,297,51,103,0.8534,0.7425,0.7941
+"original boxes, IoU 0.3",RGB only,night,159,156,241,0.5048,0.3975,0.4448
+"original boxes, IoU 0.3",RGB only,adverse,177,77,223,0.6969,0.4425,0.5413
+"original boxes, IoU 0.3",highest confidence,all,732,273,468,0.7284,0.61,0.6639
+"original boxes, IoU 0.3",highest confidence,day,300,59,100,0.8357,0.75,0.7905
+"original boxes, IoU 0.3",highest confidence,night,250,108,150,0.6983,0.625,0.6596
+"original boxes, IoU 0.3",highest confidence,adverse,182,106,218,0.6319,0.455,0.5291
+"original boxes, IoU 0.3",brightness rule (held-out),all,733,154,467,0.8264,0.6108,0.7024
+"original boxes, IoU 0.3",brightness rule (held-out),day,297,51,103,0.8534,0.7425,0.7941
+"original boxes, IoU 0.3",brightness rule (held-out),night,259,26,141,0.9088,0.6475,0.7562
+"original boxes, IoU 0.3",brightness rule (held-out),adverse,177,77,223,0.6969,0.4425,0.5413
+"original boxes, IoU 0.3",night label (reference),all,733,154,467,0.8264,0.6108,0.7024
+"original boxes, IoU 0.3",night label (reference),day,297,51,103,0.8534,0.7425,0.7941
+"original boxes, IoU 0.3",night label (reference),night,259,26,141,0.9088,0.6475,0.7562
+"original boxes, IoU 0.3",night label (reference),adverse,177,77,223,0.6969,0.4425,0.5413
+"shift corrected, IoU 0.3",IR only,all,660,124,540,0.8418,0.55,0.6653
+"shift corrected, IoU 0.3",IR only,day,254,36,146,0.8759,0.635,0.7362
+"shift corrected, IoU 0.3",IR only,night,259,26,141,0.9088,0.6475,0.7562
+"shift corrected, IoU 0.3",IR only,adverse,147,62,253,0.7033,0.3675,0.4828
+"shift corrected, IoU 0.3",RGB only,all,684,233,516,0.7459,0.57,0.6462
+"shift corrected, IoU 0.3",RGB only,day,312,36,88,0.8966,0.78,0.8342
+"shift corrected, IoU 0.3",RGB only,night,194,121,206,0.6159,0.485,0.5427
+"shift corrected, IoU 0.3",RGB only,adverse,178,76,222,0.7008,0.445,0.5443
+"shift corrected, IoU 0.3",highest confidence,all,774,231,426,0.7701,0.645,0.702
+"shift corrected, IoU 0.3",highest confidence,day,318,41,82,0.8858,0.795,0.8379
+"shift corrected, IoU 0.3",highest confidence,night,265,93,135,0.7402,0.6625,0.6992
+"shift corrected, IoU 0.3",highest confidence,adverse,191,97,209,0.6632,0.4775,0.5552
+"shift corrected, IoU 0.3",brightness rule (held-out),all,748,139,452,0.8433,0.6233,0.7168
+"shift corrected, IoU 0.3",brightness rule (held-out),day,312,36,88,0.8966,0.78,0.8342
+"shift corrected, IoU 0.3",brightness rule (held-out),night,258,27,142,0.9053,0.645,0.7533
+"shift corrected, IoU 0.3",brightness rule (held-out),adverse,178,76,222,0.7008,0.445,0.5443
+"shift corrected, IoU 0.3",night label (reference),all,749,138,451,0.8444,0.6242,0.7178
+"shift corrected, IoU 0.3",night label (reference),day,312,36,88,0.8966,0.78,0.8342
+"shift corrected, IoU 0.3",night label (reference),night,259,26,141,0.9088,0.6475,0.7562
+"shift corrected, IoU 0.3",night label (reference),adverse,178,76,222,0.7008,0.445,0.5443
+"shift corrected, centre 12 px",IR only,all,682,102,518,0.8699,0.5683,0.6875
+"shift corrected, centre 12 px",IR only,day,255,35,145,0.8793,0.6375,0.7391
+"shift corrected, centre 12 px",IR only,night,279,6,121,0.9789,0.6975,0.8146
+"shift corrected, centre 12 px",IR only,adverse,148,61,252,0.7081,0.37,0.486
+"shift corrected, centre 12 px",RGB only,all,744,173,456,0.8113,0.62,0.7029
+"shift corrected, centre 12 px",RGB only,day,324,24,76,0.931,0.81,0.8663
+"shift corrected, centre 12 px",RGB only,night,210,105,190,0.6667,0.525,0.5874
+"shift corrected, centre 12 px",RGB only,adverse,210,44,190,0.8268,0.525,0.6422
+"shift corrected, centre 12 px",highest confidence,all,814,191,386,0.81,0.6783,0.7383
+"shift corrected, centre 12 px",highest confidence,day,324,35,76,0.9025,0.81,0.8538
+"shift corrected, centre 12 px",highest confidence,night,280,78,120,0.7821,0.7,0.7388
+"shift corrected, centre 12 px",highest confidence,adverse,210,78,190,0.7292,0.525,0.6105
+"shift corrected, centre 12 px",brightness rule (held-out),all,813,74,387,0.9166,0.6775,0.7791
+"shift corrected, centre 12 px",brightness rule (held-out),day,324,24,76,0.931,0.81,0.8663
+"shift corrected, centre 12 px",brightness rule (held-out),night,279,6,121,0.9789,0.6975,0.8146
+"shift corrected, centre 12 px",brightness rule (held-out),adverse,210,44,190,0.8268,0.525,0.6422
+"shift corrected, centre 12 px",night label (reference),all,813,74,387,0.9166,0.6775,0.7791
+"shift corrected, centre 12 px",night label (reference),day,324,24,76,0.931,0.81,0.8663
+"shift corrected, centre 12 px",night label (reference),night,279,6,121,0.9789,0.6975,0.8146
+"shift corrected, centre 12 px",night label (reference),adverse,210,44,190,0.8268,0.525,0.6422
+"original boxes, centre 25 px",IR only,all,690,94,510,0.8801,0.575,0.6956
+"original boxes, centre 25 px",IR only,day,260,30,140,0.8966,0.65,0.7536
+"original boxes, centre 25 px",IR only,night,279,6,121,0.9789,0.6975,0.8146
+"original boxes, centre 25 px",IR only,adverse,151,58,249,0.7225,0.3775,0.4959
+"original boxes, centre 25 px",RGB only,all,750,167,450,0.8179,0.625,0.7085
+"original boxes, centre 25 px",RGB only,day,326,22,74,0.9368,0.815,0.8717
+"original boxes, centre 25 px",RGB only,night,213,102,187,0.6762,0.5325,0.5958
+"original boxes, centre 25 px",RGB only,adverse,211,43,189,0.8307,0.5275,0.6453
+"original boxes, centre 25 px",highest confidence,all,822,183,378,0.8179,0.685,0.7456
+"original boxes, centre 25 px",highest confidence,day,327,32,73,0.9109,0.8175,0.8617
+"original boxes, centre 25 px",highest confidence,night,281,77,119,0.7849,0.7025,0.7414
+"original boxes, centre 25 px",highest confidence,adverse,214,74,186,0.7431,0.535,0.6221
+"original boxes, centre 25 px",brightness rule (held-out),all,816,71,384,0.92,0.68,0.782
+"original boxes, centre 25 px",brightness rule (held-out),day,326,22,74,0.9368,0.815,0.8717
+"original boxes, centre 25 px",brightness rule (held-out),night,279,6,121,0.9789,0.6975,0.8146
+"original boxes, centre 25 px",brightness rule (held-out),adverse,211,43,189,0.8307,0.5275,0.6453
+"original boxes, centre 25 px",night label (reference),all,816,71,384,0.92,0.68,0.782
+"original boxes, centre 25 px",night label (reference),day,326,22,74,0.9368,0.815,0.8717
+"original boxes, centre 25 px",night label (reference),night,279,6,121,0.9789,0.6975,0.8146
+"original boxes, centre 25 px",night label (reference),adverse,211,43,189,0.8307,0.5275,0.6453

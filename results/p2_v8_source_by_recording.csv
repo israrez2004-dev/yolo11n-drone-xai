@@ -1,0 +1,13 @@
+recording,strategy,F1
+rec1 night,IR only,0.8012
+rec1 night,RGB only,0.5864
+rec1 night,rule 0.35,0.8012
+rec2 day,IR only,0.5437
+rec2 day,RGB only,0.6873
+rec2 day,rule 0.35,0.6873
+rec3 day+adverse,IR only,0.6158
+rec3 day+adverse,RGB only,0.6421
+rec3 day+adverse,rule 0.35,0.6421
+rec4 night,IR only,0.6728
+rec4 night,RGB only,0.4094
+rec4 night,rule 0.35,0.6728

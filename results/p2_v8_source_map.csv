@@ -1,0 +1,2 @@
+detector,source_images,epochs,test_images,mAP50,mAP50_95
+YOLOv8n,12000,20,600,0.8689941238606921,0.42368319349125444

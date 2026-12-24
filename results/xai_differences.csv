@@ -1,0 +1,41 @@
+detector,metric,A,B,n,diff,ci_lo,ci_hi
+YOLO11n,point_v4,ODAM,"D-RISE original, 1000",180,-0.022,-0.058,0.015
+YOLO11n,point_v4,ODAM,"D-RISE modified, 200",180,0.811,0.758,0.863
+YOLO11n,point_v4,ODAM,GradCAM,180,0.683,0.612,0.759
+YOLO11n,point_v4,ODAM,Model-free blob,180,-0.061,-0.091,-0.031
+YOLO11n,hit_grid,ODAM,"D-RISE original, 1000",180,0.0,0.0,0.0
+YOLO11n,hit_grid,ODAM,"D-RISE modified, 200",180,0.028,0.006,0.054
+YOLO11n,hit_grid,ODAM,GradCAM,180,0.756,0.681,0.823
+YOLO11n,hit_grid,ODAM,Model-free blob,180,0.0,0.0,0.0
+YOLO11n,energy,ODAM,"D-RISE original, 1000",180,0.622,0.587,0.66
+YOLO11n,energy,ODAM,"D-RISE modified, 200",180,0.603,0.569,0.638
+YOLO11n,energy,ODAM,GradCAM,180,0.594,0.555,0.634
+YOLO11n,energy,ODAM,Model-free blob,180,0.165,0.127,0.203
+YOLO11n,drop5,ODAM,"D-RISE original, 1000",180,-0.01,-0.018,-0.003
+YOLO11n,drop5,ODAM,"D-RISE modified, 200",180,-0.008,-0.016,-0.002
+YOLO11n,drop5,ODAM,GradCAM,180,0.214,0.163,0.262
+YOLO11n,drop5,ODAM,Model-free blob,180,-0.01,-0.018,-0.003
+YOLO11n,dropA,ODAM,"D-RISE original, 1000",180,-0.041,-0.06,-0.025
+YOLO11n,dropA,ODAM,"D-RISE modified, 200",180,0.21,0.126,0.292
+YOLO11n,dropA,ODAM,GradCAM,180,0.519,0.445,0.59
+YOLO11n,dropA,ODAM,Model-free blob,180,0.026,0.009,0.043
+YOLOv8n,point_v4,ODAM,"D-RISE original, 1000",90,0.044,0.01,0.086
+YOLOv8n,point_v4,ODAM,"D-RISE modified, 200",90,0.822,0.733,0.906
+YOLOv8n,point_v4,ODAM,GradCAM,90,0.644,0.529,0.755
+YOLOv8n,point_v4,ODAM,Model-free blob,90,0.0,0.0,0.0
+YOLOv8n,hit_grid,ODAM,"D-RISE original, 1000",90,0.011,0.0,0.036
+YOLOv8n,hit_grid,ODAM,"D-RISE modified, 200",90,0.167,0.091,0.25
+YOLOv8n,hit_grid,ODAM,GradCAM,90,0.689,0.583,0.788
+YOLOv8n,hit_grid,ODAM,Model-free blob,90,0.0,0.0,0.0
+YOLOv8n,energy,ODAM,"D-RISE original, 1000",90,0.86,0.829,0.888
+YOLOv8n,energy,ODAM,"D-RISE modified, 200",90,0.853,0.826,0.878
+YOLOv8n,energy,ODAM,GradCAM,90,0.684,0.595,0.761
+YOLOv8n,energy,ODAM,Model-free blob,90,0.406,0.373,0.435
+YOLOv8n,drop5,ODAM,"D-RISE original, 1000",90,-0.021,-0.043,-0.003
+YOLOv8n,drop5,ODAM,"D-RISE modified, 200",90,-0.02,-0.042,-0.003
+YOLOv8n,drop5,ODAM,GradCAM,90,0.299,0.193,0.404
+YOLOv8n,drop5,ODAM,Model-free blob,90,-0.021,-0.044,-0.003
+YOLOv8n,dropA,ODAM,"D-RISE original, 1000",90,-0.024,-0.047,-0.005
+YOLOv8n,dropA,ODAM,"D-RISE modified, 200",90,0.283,0.191,0.376
+YOLOv8n,dropA,ODAM,GradCAM,90,0.47,0.35,0.58
+YOLOv8n,dropA,ODAM,Model-free blob,90,-0.023,-0.046,-0.001

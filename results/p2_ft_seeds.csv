@@ -1,0 +1,20 @@
+strategy,n_train,seed,F1
+"rule, no training",0,-1,0.7791
+IR fine-tuned,50,0,0.6684
+RGB fine-tuned,50,0,0.659
+fine-tuned + rule,50,0,0.7491
+IR fine-tuned,50,1,0.6746
+RGB fine-tuned,50,1,0.6575
+fine-tuned + rule,50,1,0.7488
+IR fine-tuned,50,2,0.6658
+RGB fine-tuned,50,2,0.6527
+fine-tuned + rule,50,2,0.7375
+IR fine-tuned,200,0,0.6932
+RGB fine-tuned,200,0,0.6251
+fine-tuned + rule,200,0,0.7354
+IR fine-tuned,200,1,0.6817
+RGB fine-tuned,200,1,0.627
+fine-tuned + rule,200,1,0.7424
+IR fine-tuned,200,2,0.6856
+RGB fine-tuned,200,2,0.632
+fine-tuned + rule,200,2,0.7446

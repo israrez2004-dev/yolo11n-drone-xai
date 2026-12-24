@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# text files use LF on every system; images, models and archives are never converted
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.pdf binary
+*.pt binary
+*.npz binary

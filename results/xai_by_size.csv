@@ -1,0 +1,34 @@
+detector,size,method,area,point_v4,hit_grid,drop5,dropA
+YOLO11n,small,"D-RISE modified, 200",277.729,0.068,0.966,1.0,0.549
+YOLO11n,small,"D-RISE original, 1000",277.729,0.932,1.0,1.0,0.879
+YOLO11n,small,"D-RISE original, 5000",264.824,1.0,1.0,1.0,0.847
+YOLO11n,small,GradCAM,277.729,0.356,0.288,0.837,0.31
+YOLO11n,small,Model-free blob,277.729,1.0,1.0,1.0,0.792
+YOLO11n,small,ODAM,277.729,0.915,1.0,0.999,0.822
+YOLO11n,medium,"D-RISE modified, 200",491.167,0.1,0.967,1.0,0.586
+YOLO11n,medium,"D-RISE original, 1000",491.167,0.967,1.0,1.0,0.866
+YOLO11n,medium,"D-RISE original, 5000",467.077,1.0,1.0,1.0,0.941
+YOLO11n,medium,GradCAM,491.167,0.167,0.183,0.725,0.311
+YOLO11n,medium,Model-free blob,491.167,1.0,1.0,1.0,0.762
+YOLO11n,medium,ODAM,491.167,0.917,1.0,0.99,0.814
+YOLO11n,large,"D-RISE modified, 200",1415.393,0.213,0.984,0.996,0.825
+YOLO11n,large,"D-RISE original, 1000",1415.393,0.984,1.0,0.999,0.973
+YOLO11n,large,"D-RISE original, 5000",1866.4,1.0,1.0,1.0,0.993
+YOLO11n,large,GradCAM,1415.393,0.246,0.262,0.769,0.416
+YOLO11n,large,Model-free blob,1415.393,1.0,1.0,1.0,0.96
+YOLO11n,large,ODAM,1415.393,0.984,1.0,0.981,0.957
+YOLOv8n,small,"D-RISE modified, 200",470.571,0.107,0.893,1.0,0.573
+YOLOv8n,small,"D-RISE original, 1000",470.571,0.893,0.964,1.0,0.976
+YOLOv8n,small,GradCAM,470.571,0.143,0.214,0.843,0.599
+YOLOv8n,small,Model-free blob,470.571,1.0,1.0,1.0,0.97
+YOLOv8n,small,ODAM,470.571,1.0,1.0,0.998,0.981
+YOLOv8n,medium,"D-RISE modified, 200",816.344,0.156,0.781,1.0,0.633
+YOLOv8n,medium,"D-RISE original, 1000",816.344,1.0,1.0,1.0,0.997
+YOLOv8n,medium,GradCAM,816.344,0.5,0.406,0.774,0.611
+YOLOv8n,medium,Model-free blob,816.344,1.0,1.0,1.0,0.994
+YOLOv8n,medium,ODAM,816.344,1.0,1.0,0.982,0.963
+YOLOv8n,large,"D-RISE modified, 200",1547.267,0.267,0.833,0.999,0.83
+YOLOv8n,large,"D-RISE original, 1000",1547.267,0.967,1.0,1.0,0.986
+YOLOv8n,large,GradCAM,1547.267,0.4,0.3,0.428,0.269
+YOLOv8n,large,Model-free blob,1547.267,1.0,1.0,1.0,0.992
+YOLOv8n,large,ODAM,1547.267,1.0,1.0,0.959,0.946

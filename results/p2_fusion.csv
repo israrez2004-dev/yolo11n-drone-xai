@@ -1,0 +1,13 @@
+detector,strategy,n,TP,FP,FN,P,R,F1,AP,runs
+YOLO11n (source data),IR only,1200,682,102,518,0.8699,0.5683,0.6875,0.6222,1
+YOLO11n (source data),RGB only,1200,744,173,456,0.8113,0.62,0.7029,0.6685,1
+YOLO11n (source data),late fusion (max),1200,840,259,360,0.7643,0.7,0.7308,0.7368,2
+YOLO11n (source data),late fusion (prob.),1200,849,266,351,0.7614,0.7075,0.7335,0.7394,2
+YOLO11n (source data),"brightness rule, fixed 0.35",1200,813,74,387,0.9166,0.6775,0.7791,0.7492,1
+YOLO11n (source data),"brightness rule, held-out",1200,813,74,387,0.9166,0.6775,0.7791,0.7499,1
+YOLOv8n (few target images),IR only,1200,515,278,685,0.6494,0.4292,0.5168,0.3958,1
+YOLOv8n (few target images),RGB only,1200,326,246,874,0.5699,0.2717,0.3679,0.2099,1
+YOLOv8n (few target images),late fusion (max),1200,601,501,599,0.5454,0.5008,0.5222,0.4455,2
+YOLOv8n (few target images),late fusion (prob.),1200,601,501,599,0.5454,0.5008,0.5222,0.4605,2
+YOLOv8n (few target images),"brightness rule, fixed 0.35",1200,486,232,714,0.6769,0.405,0.5068,0.3761,1
+YOLOv8n (few target images),"brightness rule, held-out",1200,464,186,736,0.7138,0.3867,0.5016,0.3622,1
